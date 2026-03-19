@@ -1,0 +1,64 @@
+body {
+  background: linear-gradient(180deg, #0f0f1a, #1a1a2e);
+  color: white;
+  font-family: sans-serif;
+  margin: 0;
+}
+
+/* JUDUL */
+h2 {
+  text-align: center;
+  padding: 15px;
+  margin: 0;
+}
+
+/* CONTAINER */
+.container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  padding: 15px;
+}
+
+/* CARD */
+.card {
+  background: #1c1c2e;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* GAMBAR */
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+/* ISI */
+.card-content {
+  padding: 10px;
+}
+
+.title {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.price {
+  color: #00ffd5;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* MOBILE BIAR RAPI */
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
